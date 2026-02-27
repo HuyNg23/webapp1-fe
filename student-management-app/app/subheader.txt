@@ -1,0 +1,6 @@
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                      <div style={{ width: 32, height: 32, borderRadius: '50%', background: '#ccc', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 12 }}>
+                        {u.username}
+                      </div>
+                      <span>{u.username}</span>
+                    </div>
